@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="es.dam.fx.Controller" spacing="10" style="-fx-padding: 14;">
+ <Label text="WarehouseSimulator" styleClass="heading"/>
+ <HBox spacing="10"><ToggleButton fx:id="edit" text="Editar obstáculos"/><CheckBox fx:id="order" text="Crear pedido"/><Button fx:id="pause" text="Pausar"/><Slider fx:id="speed" min="0.5" max="3" value="1"/><Button fx:id="save" text="Guardar"/><Button fx:id="load" text="Cargar"/></HBox>
+ <Pane fx:id="floor" prefWidth="700" prefHeight="450" minWidth="700" minHeight="450" maxWidth="700" maxHeight="450" style="-fx-background-color:white;-fx-border-color:#8ca1b6;"/>
+ <HBox spacing="16"><Label fx:id="info"/><Label fx:id="counts"/></HBox>
+</VBox>

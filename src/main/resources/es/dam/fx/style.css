@@ -1,0 +1,7 @@
+.root { -fx-font-family: "System"; -fx-font-size: 13px; -fx-base: #f0f3f8; -fx-background: #f5f7fb; }
+.button { -fx-background-radius: 6; -fx-padding: 7 12; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #d3e6fb; }
+.button:focused { -fx-border-color: #397cc1; -fx-border-radius: 6; }
+.heading { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #203851; }
+.panel { -fx-background-color: white; -fx-background-radius: 8; -fx-padding: 12; }
+.selected { -fx-border-color: #2563eb; -fx-border-width: 2; }
